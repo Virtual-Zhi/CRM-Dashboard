@@ -1,0 +1,48 @@
+.app {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    min-height: 100vh;
+}
+
+.sidebar {
+    background: #111827;
+    color: #fff;
+    padding: 1rem;
+}
+
+.brand {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.nav {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 0.5rem;
+}
+
+.nav-link {
+    display: block;
+    padding: 0.6rem 0.8rem;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    color: #fff;
+    text-decoration: none;
+    transition: background 120ms ease, border-color 120ms ease;
+}
+
+.nav-link:hover {
+    background: #141a28;
+    border-color: #4b5563;
+}
+
+.nav-link.active {
+    background: #1f2937;
+    border-color: #60a5fa;
+}
+
+.main {
+    padding: 1.25rem 1.5rem;
+}

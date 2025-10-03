@@ -1,0 +1,49 @@
+.filters {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.filter-input,
+.filter-select {
+    width: 100%;
+}
+
+.table-wrap {
+    padding: 0;
+    /* panel already applied, but table will fill */
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table thead tr {
+    background: #f9fafb;
+}
+
+.table th,
+.table td {
+    text-align: left;
+    padding: 0.75rem;
+}
+
+.table tbody tr {
+    border-top: 1px solid var(--border);
+}
+
+.row {
+    cursor: pointer;
+    transition: background 120ms ease;
+}
+
+.row:hover {
+    background: var(--hover);
+}
+
+.empty-row {
+    padding: 1rem;
+    color: var(--muted);
+}
