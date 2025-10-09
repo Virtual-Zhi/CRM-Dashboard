@@ -16,13 +16,12 @@ function PrivateRoute({ children }) {
   return children;
 }
 
-// 🔹 Sidebar with Logout
 function Sidebar() {
   const navigate = useNavigate();
 
   const handleLogout = () => {
     localStorage.removeItem("token");
-    navigate("/"); // back to login page
+    navigate("/");
   };
 
   return (
@@ -48,7 +47,7 @@ function Sidebar() {
           </li>
         </ul>
       </nav>
-      {/* 🔹 Logout button */}
+      {}
       <button className="logout-button" onClick={handleLogout}>
         Logout
       </button>

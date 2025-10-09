@@ -13,7 +13,7 @@ const AuthPage = () => {
     const handleLogin = async (e) => {
         e.preventDefault();
         try {
-            const res = await fetch("http://127.0.0.1:8000/login", {
+            const res = await fetch("http://127.0.0.1:5500/login", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({ email, password }),
@@ -43,7 +43,7 @@ const AuthPage = () => {
     const handleSignUp = async (e) => {
         e.preventDefault();
         try {
-            const res = await fetch("http://127.0.0.1:8000/signup", {
+            const res = await fetch("http://127.0.0.1:5500/signup", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({ email, password }),

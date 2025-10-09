@@ -28,6 +28,7 @@ cd crm-dashboard
 2. Install dependencies:
 ```bash
 npm install
+npm install -g concurrently
 ```
 
 3. Configure environment variables:

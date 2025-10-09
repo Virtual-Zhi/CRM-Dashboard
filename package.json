@@ -4,7 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "concurrently \"npm run frontend\" \"npm run backend\"",
+    "frontend": "vite",
+    "backend": "python -m uvicorn backend.server:app --reload --port 5500",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"

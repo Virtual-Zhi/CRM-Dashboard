@@ -71,7 +71,7 @@ export default function Students({ students }) {
                     </thead>
                     <tbody>
                         {filtered.map(s => (
-                            <tr key={s.id} className="row" onClick={() => navigate(`/students/${s.id}`)}>
+                            <tr key={s.id} className="row" onClick={() => navigate(`/app/students/${s.id}`)}>
                                 <td>{s.name}</td>
                                 <td>{s.email}</td>
                                 <td>{s.country}</td>

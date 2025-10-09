@@ -69,7 +69,7 @@ export default function StudentProfile({ initial }) {
 
     return (
         <div>
-            <Link to="/students" className="back-link">← Back</Link>
+            <Link to="/app/students" className="back-link">← Back</Link>
             <h1>{student.name}</h1>
 
             <div className="profile-grid">
